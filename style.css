@@ -1,0 +1,295 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+   Global
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar{
+    transition:.3s;
+}
+
+.navbar-brand{
+    font-size:1.5rem;
+}
+
+.nav-link{
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* ==========================
+   Hero Banner
+========================== */
+
+.hero{
+
+    height:90vh;
+
+    background:linear-gradient(rgba(0,0,0,.55),
+    rgba(0,0,0,.55)),
+    url("images/banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:4rem;
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    font-size:1.3rem;
+
+}
+
+/* ==========================
+   Button
+========================== */
+
+.btn{
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================
+   Card
+========================== */
+
+.member-card{
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+}
+
+.member-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2)!important;
+
+}
+
+.member-card img{
+
+    height:280px;
+
+    object-fit:cover;
+
+}
+
+.card-body{
+
+    padding:25px;
+
+}
+
+.card h4{
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================
+   Section
+========================== */
+
+section h2{
+
+    color:#0d6efd;
+
+    position:relative;
+
+    display:inline-block;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:70%;
+
+    height:4px;
+
+    background:#ffc107;
+
+    left:15%;
+
+    bottom:-10px;
+
+    border-radius:20px;
+
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+
+    margin-top:60px;
+
+}
+
+footer h5{
+
+    font-weight:600;
+
+}
+
+/* ==========================
+   Animation
+========================== */
+
+.member-card{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px){
+
+.hero h1{
+
+    font-size:3rem;
+
+}
+
+.hero{
+
+    height:70vh;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+    font-size:2.5rem;
+
+}
+
+.hero p{
+
+    font-size:1rem;
+
+}
+
+.member-card img{
+
+    height:240px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+
+    height:60vh;
+
+}
+
+.hero h1{
+
+    font-size:2rem;
+
+}
+
+.hero p{
+
+    font-size:.95rem;
+
+}
+
+}
